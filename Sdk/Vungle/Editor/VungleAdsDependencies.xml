@@ -1,0 +1,16 @@
+<dependencies>
+<!--
+  <androidPackages>
+    <androidPackage spec="com.vungle:vungle-ads:7.6.0">
+    </androidPackage>
+  </androidPackages>
+
+  <iosPods>
+    <iosPod name="VungleAds" version="~> 7.6.0">
+      <sources>
+        <source>https://github.com/CocoaPods/Specs</source>
+      </sources>
+    </iosPod>
+  </iosPods>
+-->
+</dependencies>
